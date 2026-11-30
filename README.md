@@ -154,7 +154,7 @@ Read [Security notes](docs/SECURITY.md) before extending provider support. Unoff
 
 The software core is [MIT-licensed](LICENSE). No mandatory subscription, credit card, or paid feature unlock is required for the local MVP or static demo.
 
-Third-party costs are separate and must be disclosed: your own server/domain, operations, and any optional **Meta WhatsApp Business Platform** messaging charges. Pricing depends on destination and Meta's current terms; consult the [official WhatsApp pricing documentation](https://developers.facebook.com/docs/whatsapp/pricing/) before a real deployment.
+Third-party costs are separate and must be disclosed: your own server/domain, operations, and any optional **Meta WhatsApp Business Platform** messaging charges. The software's free core does not make Meta delivery free. As of 1 October 2026, Meta charges for delivered business-to-user messages by message category and the recipient's market; inbound user messages are not charged. Each business phone number receives 1,000 delivered service messages free per month; from the 1,001st service message, the applicable market rate applies. This allowance resets monthly and does not roll over. Marketing, utility, and authentication templates have their own per-delivered-message rates. After the free service allowance is used, a payment method is required for billable service-message delivery. These are Meta charges, not Nabu Reach fees. Rates can change, so consult the [official WhatsApp pricing documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) before enabling any provider integration.
 
 ## Roadmap
 
